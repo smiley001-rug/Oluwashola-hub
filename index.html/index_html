@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Oluwashola Hub brings you technology, education, entertainment, agriculture and business information.">
+<title>Oluwashola Hub</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#222;background:#f5f7fa}
+header{background:#14243b;color:white;padding:20px;text-align:center}
+header h2{margin:0;font-size:25px}
+nav{background:#203c60;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#14243b,#2463a6);color:white;padding:65px 20px;text-align:center}
+.hero h1{font-size:38px}
+.hero p{font-size:17px}
+button{background:#f2bd55;border:0;padding:13px 24px;border-radius:6px;font-weight:bold}
+.container{max-width:1100px;margin:auto;padding:35px 18px}
+.container h2{text-align:center;color:#14243b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:12px;box-shadow:0 3px 12px #0001;text-align:center}
+.card span{font-size:40px}
+.card h3{color:#2463a6}
+.card p{color:#555;line-height:1.6}
+.about{background:white;padding:30px;text-align:center;margin-top:30px;border-radius:10px}
+footer{background:#14243b;color:white;text-align:center;padding:25px;margin-top:35px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🌍 OLUWASHOLA HUB</h2>
+<p>Knowledge • Innovation • Opportunities</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#topics">Topics</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h1>Welcome to Oluwashola Hub</h1>
+<p>Your destination for technology, education, entertainment, agriculture and business.</p>
+<button onclick="document.getElementById('topics').scrollIntoView({behavior:'smooth'})">Explore Now</button>
+</section>
+
+<div class="container" id="topics">
+<h2>Explore Our Categories</h2>
+
+<div class="grid">
+
+<div class="card">
+<span>📱</span>
+<h3>Technology & AI</h3>
+<p>Discover artificial intelligence, mobile applications, gadgets and digital innovation.</p>
+</div>
+
+<div class="card">
+<span>🎓</span>
+<h3>Education</h3>
+<p>Explore scholarships, university admissions, study guides and learning opportunities.</p>
+</div>
+
+<div class="card">
+<span>🎬</span>
+<h3>Entertainment</h3>
+<p>Discover entertainment, music, movies and interesting stories.</p>
+</div>
+
+<div class="card">
+<span>🌱</span>
+<h3>Agriculture</h3>
+<p>Learn about poultry, livestock, farming techniques and agricultural businesses.</p>
+</div>
+
+<div class="card">
+<span>💼</span>
+<h3>Business</h3>
+<p>Explore entrepreneurship, business development and money management education.</p>
+</div>
+
+</div>
+
+<div class="about" id="about">
+<h2>About Oluwashola Hub</h2>
+<p>Oluwashola Hub is an information platform created to share useful knowledge, opportunities and practical guides with readers in Nigeria and around the world.</p>
+</div>
+
+<div class="about" id="contact">
+<h2>Contact Us</h2>
+<p>Have questions or suggestions? We would love to hear from you.</p>
+<p>Contact details coming soon.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Oluwashola Hub. All Rights Reserved.</p>
+<p>Knowledge for Everyone.</p>
+</footer>
+
+</body>
+</html>
